@@ -1,0 +1,30 @@
+{
+  "name": "plag-check",
+  "module": "src/main.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run --watch src/main.ts",
+    "start": "bun run src/main.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio",
+    "seed": "bun run scripts/seed.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pg": "^8.20.0",
+    "drizzle-kit": "^0.31.10"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@elysiajs/swagger": "^1.3.1",
+    "drizzle-orm": "^0.45.2",
+    "elysia": "^1.4.28",
+    "openai": "^6.34.0",
+    "pg": "^8.20.0",
+    "zod": "^4.3.6"
+  }
+}
